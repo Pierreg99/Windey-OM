@@ -10,3 +10,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 -m unittest -v
+      - run: cargo test --locked --offline
+      - run: cargo build --locked --offline

@@ -26,3 +26,5 @@ Five bounded acceptance stages per domain (100 phases). Stage ordering: contract
 | 96–100 | Hub | offline catalog and consent |
 
 Wave 01: bounded PE32 reference slice and 10 local test methods; no domain fully accepted. All 100 formal phases remain open or partial until individual gate evidence exists. Wave 02: native Rust loader + differential fixtures; PE32+ parser, section overlaps, image alignment, optional-header invariants, imports and relocations in isolated incremental steps. Stop on regression or missing permission. No auto-merge, paid infrastructure or broad release.
+
+Wave 02: Rust source and test cases authored, Python regression reproduced. No phase accepted. Detailed 100-item state: [PHASES.md](PHASES.md). No new remote workflow triggered by this task.
