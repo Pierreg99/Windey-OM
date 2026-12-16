@@ -19,3 +19,6 @@ GPU plan: implement D3D contracts and DXGI, then translation to Vulkan, optional
 Benchmark contract: matched fixture, host OS/CPU/GPU/driver, build hash, warmup, sample count, p50/p95 latency, correctness checksum; no comparison without equal workloads. Measure native Rust parser against Python reference before replacing it. No performance results available.
 
 DE: Eigenständige Rust-Runtime als Ziel. Python dient als ausführbare Referenz. Sicherheitsgrenzen, versionierte ABI und reproduzierbare Kompatibilitätsnachweise haben Vorrang. Keine allgemeine Programmausführung in Wave 01.
+
+## Wave 02 update
+Rust source now exists with no unsafe code or external dependencies, strict PE inspection and bounded evaluator. It is not a native guest runtime. The six edition labels are parsed, not distributable packages. Win32/NT and D3D-to-Vulkan implementation require tested guest interfaces before graphics. Keep Rust tests and Python reference independent, compare aligned PE32 cases only.

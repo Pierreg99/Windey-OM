@@ -15,3 +15,7 @@ DE: Portiere den Parser mit geprüfter Arithmetik nach Rust und vergleiche Ergeb
 ## 4. Gaming / Spiele
 EN: Start with deterministic graphics and input fixtures. Compare against documented behavior, never claim performance without matched measurements.
 DE: Beginne mit deterministischen Grafik- und Eingabetests. Vergleiche dokumentiertes Verhalten und behaupte keine Leistung ohne vergleichbare Messungen.
+
+## 5. Rust contracts / Rust-Verträge
+EN: Run cargo test --locked --offline; inspect raw and virtual ranges, create aligned PE32 and PE32+ fixtures, and compare the aligned x86 case against Python. Then validate integer calling convention locations against an independent Windows reference. The current model does not marshal calls.
+DE: Rust-Tests lokal ausführen; ausgerichtete PE32- und PE32+-Fixtures prüfen; x86 gegen Python vergleichen. ABI-Argumentpositionen unabhängig unter Windows validieren. Keine tatsächliche native Aufrufvermittlung vorhanden.
